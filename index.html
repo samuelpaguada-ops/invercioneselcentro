@@ -1,0 +1,293 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#0f1116">
+
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Inversiones El Centro: mini súper con bebidas, limpieza, snacks, abarrotes, frutas, verduras, lácteos y helados.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Inversiones El Centro | Mini súper completo">
+    <meta property="og:description" content="Variedad de productos: bebidas, limpieza, snacks, abarrotes, frutas, verduras, lácteos y helados con buenos precios.">
+    <meta property="og:image" content="img%20remasterizadas/img10-Picsart-AiImageEnhancer.jpeg">
+    <meta property="og:url" content="https://example.com/">
+    <meta name="twitter:card" content="summary_large_image">
+    <script src="scrip.js" defer></script>
+    <title>Inversiones El Centro</title>
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="Abrir menú lateral" aria-controls="drawer" aria-expanded="false">
+    <span></span><span></span><span></span>
+</button>
+
+<div class="drawer-overlay" hidden></div>
+<aside class="side-drawer" id="drawer" aria-hidden="true">
+    <button class="drawer-close" aria-label="Cerrar menú">×</button>
+    <nav class="drawer-nav">
+        <a href="#top">Inicio</a>
+        <a href="#horario">Horario</a>
+        <a href="#bebidas">Bebidas</a>
+        <a href="#limpieza">Limpieza</a>
+        <a href="#snacks">Snacks</a>
+        <a href="#abarrotes">Abarrotes</a>
+        <a href="#verduras-y-frutas">Verduras y Frutas</a>
+        <a href="#lacteos-de-calidad">Lácteos</a>
+        <a href="#helados">Helados</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#ubicacion">Ubicación</a>
+    </nav>
+    <p class="drawer-note">Toca una sección para saltar directo.</p>
+</aside>
+
+<header class="hero" id="top">
+    <div class="hero__content">
+        <p class="schedule-chip">Lunes a domingo · 7:00 AM - 10:10 PM</p>
+        <h1>Inversiones El Centro</h1>
+        <h3>En nuestro mini súper encontrarás alimentos, bebidas, productos de limpieza y más, con buena calidad y precios accesibles, todo en un solo lugar para compras rápidas y fáciles.</h3>
+    </div>
+</header>
+
+<main>
+    <section class="horario" id="horario">
+        <h2>Horario de atención</h2>
+        <p>Lunes a domingo: 7:00 AM - 10:10 PM</p>
+    </section>
+
+    <section class="category-menu" aria-label="Navegación rápida por categorías">
+        <div class="chip-track">
+            <button class="category-chip active" data-target="#bebidas">Bebidas</button>
+            <button class="category-chip" data-target="#limpieza">Limpieza</button>
+            <button class="category-chip" data-target="#snacks">Snacks</button>
+            <button class="category-chip" data-target="#abarrotes">Abarrotes</button>
+            <button class="category-chip" data-target="#verduras-y-frutas">Verduras y frutas</button>
+            <button class="category-chip" data-target="#lacteos-de-calidad">Lácteos</button>
+            <button class="category-chip" data-target="#helados">Helados</button>
+            <span class="chip-indicator" aria-hidden="true"></span>
+        </div>
+    </section>
+
+    <section class="catalogo">
+        <div class="areas-de-bebidas catalog-card" data-section="bebidas">
+            <h2 id="bebidas">Bebidas</h2>
+            <h4>Refresca tu día con nuestras bebidas</h4>
+
+            <img src="img remasterizadas/img5-Picsart-AiImageEnhancer.jpeg"
+                 width="450"
+                 height="350"
+                 alt="Variedad de refrescos y jugos en góndola iluminada">
+
+            <p>El sabor perfecto para acompañar tus mejores momentos. Encuentra desde aguas purificadas y energéticas hasta refrescos y jugos fríos para cada ocasión.</p>
+        </div>
+
+
+        <div class="producctos-de-limpieza catalog-card" data-section="limpieza">
+            <h2 id="limpieza">Productos de limpieza</h2>
+            <h4>Limpieza que se nota, calidad que se siente</h4>
+
+            <img src="img remasterizadas/img2-Picsart-AiImageEnhancer (1).jpeg" 
+                 alt="Estante con variedad de productos de limpieza" 
+                 width="450" height="350">
+
+            <p>Nuestros productos de limpieza están diseñados para mantener tu hogar limpio, fresco y libre de bacterias. Ofrecemos soluciones efectivas para cada espacio, ayudándote a eliminar la suciedad y mantener un ambiente saludable para toda tu familia.</p>
+        </div>
+
+
+        <div class="snacks-y-golosinas catalog-card" data-section="snacks">
+            <h2 id="snacks">Snacks y golosinas</h2>
+            <h4>El sabor perfecto para cada momento</h4>
+
+            <img src="img%20remasterizadas/img3-Picsart-AiImageEnhancer.jpeg"
+                 width="450"
+                 height="350"
+                 alt="Snacks y golosinas surtidas">
+
+            <p>En esta sección encontrarás una variedad de snacks deliciosos para disfrutar en cualquier momento del día. Productos frescos y de calidad ideales para compartir o para darte un gusto.</p>
+
+        </div>
+
+        <div class="abarrotes catalog-card" data-section="abarrotes">
+            <h2 id="abarrotes">Abarrotes</h2>
+            <h4>Todo lo esencial para tu cocina en un solo lugar.</h4>
+
+            <img src="img%20remasterizadas/img1.jpeg"
+                 width="450"
+                 height="350"
+                 alt="Productos de abarrotes en estantería">
+
+            <p>En nuestra sección de abarrotes encontrarás productos básicos como arroz, azúcar, salsas, granos y otros alimentos esenciales para tu hogar, disponibles a buen precio y de excelente calidad.</p>
+        </div>
+
+        <div class="verduras-y-frutas catalog-card" data-section="verduras-y-frutas">
+            <h2 id="verduras-y-frutas">Verduras y Frutas</h2>
+            <h4>Frescura y sabor directo a tu mesa.</h4>
+
+            <img src="img%20remasterizadas/img6-Picsart-AiImageEnhancer.jpeg"
+                 width="450"
+                 height="350"
+                 alt="Verduras y frutas frescas exhibidas">
+
+            <p>Encuentra frutas y verduras frescas, de calidad y listas para tu hogar. Productos seleccionados para brindarte sabor, salud y la mejor frescura en cada bocado.</p>
+        </div>
+
+        <div class="lacteos-de-calidad catalog-card" data-section="lacteos-de-calidad">
+            <h2 id="lacteos-de-calidad">Lácteos de Calidad</h2>
+            <h4>Productos lácteos frescos y nutritivos.</h4>
+
+            <img src="img%20remasterizadas/img11.png"
+                 width="450"
+                 height="350"
+                 alt="Lácteos de calidad en refrigerador">
+                 
+
+            <p>En nuestra sección de lácteos encontrarás leche, quesos, yogures y otros productos ricos en nutrientes esenciales. Todos nuestros productos garantizan frescura, calidad y sabor para el bienestar de toda tu familia.</p>
+        </div>
+    </section>
+
+    <section class="helados" id="helados">
+        <div class="helados-header">
+            <h2>Helados especiales</h2>
+            <p>Sabores fríos para el calor: opciones listas para llevar y compartir.</p>
+        </div>
+        <div class="helados-grid">
+            <article class="helado-card">
+                <span class="helado-badge">Helados Sarita</span>
+                <p>Helados cremosos de tradición local, perfectos para disfrutar en familia después de las compras.</p>
+                <img src="img remasterizadas/img19.webp" alt="Presentación de Helados Sarita con varios sabores">
+            </article>
+            <article class="helado-card">
+                <span class="helado-badge">Casa Helado</span>
+                <p>Paletas y helados artesanales con ingredientes frescos; refresca tu día con sus combinaciones dulces.</p>
+                <img src="img remasterizadas/img20.webp" alt="Helados Casa Helado exhibidos en congelador">
+            </article>
+            <article class="helado-card">
+                <span class="helado-badge">Paletas tropicales</span>
+                <p>Mix de frutas como mango y piña, listas para un antojo rápido y refrescante.</p>
+                <img src="img remasterizadas/img21.webp" alt="Paletas heladas de frutas tropicales">
+            </article>
+            <article class="helado-card">
+                <span class="helado-badge">Cremas clásicas</span>
+                <p>Presentaciones cremosas en vaso, ideales para llevar mientras recorres la tienda.</p>
+                <img src="img remasterizadas/img22.webp" alt="Helado cremoso en vaso con topping">
+            </article>
+            <article class="helado-card">
+                <span class="helado-badge">Conos listos</span>
+                <p>Conos crocantes con helado suave, perfectos para salir del paso.</p>
+                <img src="img remasterizadas/img23.webp" alt="Conos de helado listos para servir">
+            </article>
+            <article class="helado-card">
+                <span class="helado-badge">Doble sabor</span>
+                <p>Combinaciones de dos sabores en un mismo empaque para compartir o probar algo nuevo.</p>
+                <img src="img remasterizadas/img24.webp" alt="Empaque de helado con doble sabor">
+            </article>
+            <article class="helado-card">
+                <span class="helado-badge">Sándwich helado</span>
+                <p>Galleta suave con centro helado, el favorito para los peques.</p>
+                <img src="img remasterizadas/img25.webp" alt="Sándwich de helado en empaque individual">
+            </article>
+            <article class="helado-card">
+                <span class="helado-badge">Paleta cremosa</span>
+                <p>Paletas estilo gourmet con baño de chocolate y relleno cremoso.</p>
+                <img src="img remasterizadas/img26.webp" alt="Paleta de helado bañada en chocolate">
+            </article>
+            <article class="helado-card">
+                <span class="helado-badge">Mini bocados</span>
+                <p>Bocados helados perfectos para compartir en la fila o camino a casa.</p>
+                <img src="img remasterizadas/img27.webp" alt="Bocados pequeños de helado">
+            </article>
+            <article class="helado-card">
+                <span class="helado-badge">Tarrinas familiares</span>
+                <p>Presentaciones grandes para el congelador de casa; rinde para todos.</p>
+                <img src="img remasterizadas/img28.webp" alt="Tarrina grande de helado familiar">
+            </article>
+            <article class="helado-card">
+                <span class="helado-badge">Cono extra</span>
+                <p>Cono XL con topping crujiente para quienes quieren más cantidad.</p>
+                <img src="img remasterizadas/img29.webp" alt="Cono grande de helado con topping">
+            </article>
+            <article class="helado-card">
+                <span class="helado-badge">Paleta frutal</span>
+                <p>Paletas a base de fruta natural, menos azúcar y más frescura.</p>
+                <img src="img remasterizadas/img30.webp" alt="Paleta de fruta natural con trozos visibles">
+            </article>
+        </div>
+    </section>
+
+    <section class="ubicacion" id="ubicacion"> 
+        <h2>Ubicación del establecimiento</h2>
+        <div class="fachada">
+            <h3>Fachada del mini súper</h3>
+            <p>Así luce la entrada principal; ubícanos por este frente.</p>
+            <img src="img%20remasterizadas/img12.png" alt="Fachada del mini súper Inversiones El Centro">
+        </div>
+        <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3820.193559614852!2d-88.303259384965!3d14.84506228000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f642f837d7af191%3A0xfa77558251415cc9!2sInversiones%20El%20Centro!5e0!3m2!1ses!2shn!4v1700000000000!5m2!1ses!2shn"
+        width="600"
+        height="450"
+        style="border:0;"
+        allowfullscreen=""  
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+
+        >
+        <section> 
+            <h2>Te ofrecemos servicios sin limitaciones</h2>
+            <h3>¡Visítanos y descubre todo lo que tenemos para ti!</h3>
+            <div class="servicios">
+                <img src="img remasterizadas/img14.webp" alt="Recarga Claro" width="200">
+                <p>Recargas Claro disponibles: acércate y conoce nuestro establecimiento.</p>
+            </div>
+            
+        </section>
+
+        </iframe>
+    </section>
+</main>
+
+<footer class="footer-services" id="servicios">
+    <h2>Servicios adicionales</h2>
+    <div class="service-item">
+        <img src="img remasterizadas/img14.webp" alt="Recargas Claro">
+        <div class="service-copy">
+            <h3>Recargas Claro</h3>
+            <p>Recargas electrónicas al instante para mantener tu línea Claro siempre activa.</p>
+        </div>
+    </div>
+    <div class="service-item">
+        <img src="img remasterizadas/img13.webp" alt="Recargas Tigo">
+        <div class="service-copy">
+            <h3>Recargas Tigo</h3>
+            <p>Agrega saldo a tu número Tigo en segundos, sin cargos adicionales.</p>
+        </div>
+    </div>
+    <div class="service-item">
+        <img src="img remasterizadas/img15.webp" alt="Transacciones Tigo Money">
+        <div class="service-copy">
+            <h3>Tigo Money</h3>
+            <p>Envía y recibe dinero con Tigo Money: pagos, giros y cobros seguros en el momento.</p>
+        </div>
+    </div>
+    <div class="service-item contact-highlight">
+        <img src="img remasterizadas/img12.png" alt="Teléfono de contacto">
+        <div class="service-copy">
+            <h3>¡Contáctanos ya!</h3>
+            <p class="contact-number">9669 9550</p>
+            <p>Pedidos rápidos, consultas o cotizaciones. Escríbenos o llámanos y te atendemos al instante.</p>
+        </div>
+    </div>
+    <div class="footer-meta">
+        <p class="footer-description">Inversiones El Centro es tu mini súper de confianza: bebidas frías, abarrotes, frutas, verduras, lácteos, helados y recargas en un mismo lugar.</p>
+        <p class="copyright">© 2026 Inversiones El Centro. Todos los derechos reservados.</p>
+    </div>
+</footer>
+
+</body>
+</html>
+
